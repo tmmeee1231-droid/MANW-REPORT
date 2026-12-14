@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909"><meta name="description" content="MANW REPORT — سجل خاص لتوثيق وقائع المضايقة وتجهيز البلاغ الرسمي.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>MANW REPORT</title>
+<style>
+:root{color-scheme:dark;--red:#ed1c24;--bg:#090909;--panel:#141414;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#26090b 0,#090909 52%);color:#f5f5f5;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+main{width:min(760px,94%);margin:28px auto;padding-bottom:40px}.brand{text-align:center;margin:30px 0}.brand .mark{font-size:13px;letter-spacing:5px;color:var(--red);font-weight:900}.brand h1{font-size:clamp(34px,8vw,58px);margin:8px 0 0;font-weight:950;letter-spacing:2px}.brand p{color:var(--muted);margin:8px 0}
+.panel{background:#111;border:1px solid #3a1719;border-radius:18px;padding:20px;margin:16px 0;box-shadow:0 12px 35px #0008}h2{font-size:19px;margin:0 0 16px}label{display:block;font-size:14px;color:#ddd;margin:13px 0 7px}
+input,select,textarea{width:100%;padding:13px;border-radius:10px;border:1px solid #444;background:#080808;color:#fff;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--red)}textarea{min-height:90px;resize:vertical}
+button,.linkbtn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:12px 17px;background:var(--red);color:white;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;margin:7px 5px 0 0}button.secondary,.linkbtn.secondary{background:#292929;border:1px solid #555}button.danger{background:#5b1014}.note{color:#bbb;font-size:13px;line-height:1.8}.warning{border-right:3px solid var(--red);padding:10px 12px;background:#260d0e;border-radius:8px;color:#f4dede;line-height:1.8;font-size:13px}
+.item{border:1px solid #333;border-radius:12px;padding:13px;margin:10px 0;background:#0b0b0b}.item strong{color:#ff6268}.item p{margin:6px 0;color:#ccc;white-space:pre-wrap}.empty{color:#999;text-align:center;padding:20px}.actions{display:flex;flex-wrap:wrap;gap:6px}.actions button{font-size:13px}.footer{text-align:center;color:#777;font-size:12px;margin-top:25px}
+</style>
+</head>
+<body><main>
+<header class="brand"><div class="mark">🦅 MANW SECURITY PROJECT</div><h1>MANW <span style="color:var(--red)">REPORT</span></h1><p>وثّق الواقعة، واحفظ حقك، وبلّغ بالطريقة الرسمية.</p></header>
+<section class="panel"><h2>＋ تسجيل واقعة مضايقة</h2>
+<form id="reportForm">
+<label for="number">رقم واتساب محل البلاغ (مع مفتاح الدولة)</label><input id="number" inputmode="tel" autocomplete="off" placeholder="مثال: 201xxxxxxxxx" required maxlength="20">
+<label for="kind">نوع الواقعة</label><select id="kind" required><option value="">اختر نوع المضايقة</option><option>رسائل متكررة غير مرغوبة</option><option>تهديد أو ابتزاز</option><option>تحرش أو محتوى جنسي غير مرغوب</option><option>انتحال شخصية</option><option>إساءة أو سب</option><option>نوع آخر</option></select>
+<label for="date">تاريخ الواقعة</label><input id="date" type="date" required>
+<label for="details">وصف مختصر (اختياري — لا تكتبي أسرارًا أو بيانات شخصية)</label><textarea id="details" maxlength="700" placeholder="اكتبي ما حدث باختصار..."></textarea>
+<p class="note">لا يلزم رفع صور أو كتابة اسمك. لا تسجّلي بيانات أي شخص دون موافقته.</p>
+<button type="submit">حفظ الواقعة على هذا الجهاز</button>
+</form></section>
+<section class="panel"><h2>سجل الوقائع على هذا الجهاز</h2><div id="records" class="empty">لا توجد وقائع محفوظة بعد.</div><div class="actions"><button id="export" class="secondary" type="button">تصدير السجل JSON</button><button id="clear" class="danger" type="button">مسح السجل من هذا الجهاز</button></div><p class="note">السجل محفوظ محليًا في متصفح هذا الجهاز فقط. لا يوجد إرسال إلى خادم أو لوحة تحكم مركزية. امسحيه إذا كان الجهاز مشتركًا.</p></section>
+<section class="panel"><h2>الإبلاغ الرسمي</h2><p class="note">لا يستطيع هذا الموقع تعطيل حساب واتساب أو إرسال بلاغ نيابةً عنك. قدّمي بلاغًا حقيقيًا من داخل واتساب للحساب أو الرسالة المعنية، واحظري الحساب عند الحاجة. احتفظي بالأدلة بأمان إذا كان ذلك آمنًا لك.</p>
+<a class="linkbtn" href="https://faq.whatsapp.com/" target="_blank" rel="noopener">مركز مساعدة واتساب</a>
+<a class="linkbtn secondary" href="https://www.whatsapp.com/contact/" target="_blank" rel="noopener">التواصل مع واتساب</a>
+</section>
+<div class="warning">تنبيه: لا تستخدمي الموقع للبلاغات الكيدية أو تكرار نفس الواقعة بصورة مضللة. البلاغات الكاذبة قد تضر الآخرين. واتساب وحده يراجع البلاغات ويقرر أي إجراء.</div>
+<div class="footer">MANW REPORT • أداة توثيق محلية مستقلة وليست تابعة لواتساب.</div>
+</main>
+<script>
+const KEY='manw_report_records_v1';
+const $=id=>document.getElementById(id);
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch{return []}};
+const save=data=>localStorage.setItem(KEY,JSON.stringify(data));
+function render(){const data=load();const host=$('records');host.innerHTML='';if(!data.length){host.className='empty';host.textContent='لا توجد وقائع محفوظة بعد.';return}host.className='';data.slice().reverse().forEach((r,i)=>{const card=document.createElement('article');card.className='item';const title=document.createElement('strong');title.textContent=r.kind+' — '+r.date;const number=document.createElement('p');number.textContent='الرقم: '+r.number;const details=document.createElement('p');details.textContent=r.details||'لا يوجد وصف إضافي.';const del=document.createElement('button');del.className='danger';del.type='button';del.textContent='حذف';del.addEventListener('click',()=>{if(confirm('حذف هذه الواقعة من هذا الجهاز؟')){const all=load();all.splice(all.length-1-i,1);save(all);render()}});card.append(title,number,details,del);host.append(card)})}
+$('date').value=new Date().toISOString().slice(0,10);
+$('reportForm').addEventListener('submit',e=>{e.preventDefault();const number=$('number').value.replace(/[\s()+-]/g,'');if(!/^\d{8,15}$/.test(number)){alert('اكتبي الرقم بالأرقام فقط مع مفتاح الدولة، من 8 إلى 15 رقمًا.');return}const data=load();data.push({number,kind:$('kind').value,date:$('date').value,details:$('details').value.trim(),savedAt:new Date().toISOString()});save(data);e.target.reset();$('date').value=new Date().toISOString().slice(0,10);render();alert('تم حفظ الواقعة على هذا الجهاز.')});
+$('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(load(),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='MANW-REPORT-records.json';a.click();URL.revokeObjectURL(url)});
+$('clear').addEventListener('click',()=>{if(confirm('مسح كل الوقائع المحفوظة على هذا الجهاز؟')){localStorage.removeItem(KEY);render()}});
+render();
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>
